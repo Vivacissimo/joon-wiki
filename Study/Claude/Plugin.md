@@ -2,8 +2,8 @@
 title: Plugin
 description: Claude Code 플러그인 설치 범위와 관리
 published: true
-date: 2026-12-14T12:08:00.000Z
-tags: claude, claude-code, ai
+date: 2026-12-15T08:13:00.000Z
+tags: claude,claude-code,ai
 editor: markdown
 dateCreated: 2026-12-14T12:08:00.000Z
 ---

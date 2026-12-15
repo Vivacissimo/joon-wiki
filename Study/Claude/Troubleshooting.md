@@ -2,8 +2,8 @@
 title: Troubleshooting
 description: 스킬 미적용과 언어 및 실행 오류 해결
 published: true
-date: 2026-12-14T12:08:00.000Z
-tags: claude, claude-code, ai
+date: 2026-12-15T08:13:00.000Z
+tags: claude,claude-code,ai
 editor: markdown
 dateCreated: 2026-12-14T12:08:00.000Z
 ---

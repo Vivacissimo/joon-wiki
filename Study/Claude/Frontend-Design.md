@@ -2,8 +2,8 @@
 title: Frontend Design
 description: 공식 frontend-design 스킬 설치 및 프로젝트별 적용
 published: true
-date: 2026-12-14T12:08:00.000Z
-tags: claude, claude-code, ai
+date: 2026-12-15T08:13:00.000Z
+tags: claude,claude-code,ai
 editor: markdown
 dateCreated: 2026-12-14T12:08:00.000Z
 ---
